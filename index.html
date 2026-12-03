@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<!-- saved from url=(0020)https://karpathy.ai/ -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Harshkumar Devmurari</title>
     <link rel="stylesheet" type="text/css" href="style.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> -->
 
   </head>
-  <body data-new-gr-c-s-check-loaded="14.1157.0" data-gr-ext-installed="">
+  <body>
 
     <!-- idea: have a javascript animated loss function converging in the header? :p -->
     <div id="dhead" class="container">
       <div class="row">
         <div id="dpic">
-          <img src="./files/me.png" class="ppic">
+          <img src="./files/me_v2.png" class="ppic">
         </div>
         <div id="ddesc">
           <h1>Harshkumar Devmurari</h1>
-          <h2>I like to train deep neural nets and play with datasets 🧠🤖💥</h2>
+          <h2>I like to train deep neural nets and ship them into real systems 🧠🤖💥</h2>
           <div id="dico">
             <a href="https://www.linkedin.com/in/devmurari-harshkumar/"><img src="./files/linkedin.svg" class="iico"></a>
             <a href="https://github.com/Harsh19012003"><img src="./files/github.svg" class="iico"></a>
+            <a href="https://scholar.google.com/citations?user=HdGPe4YAAAAJ&hl=en&oi=ao"><img src="./files/scholar.svg" class="iico" title="Google Scholar"></a>
+            <a href="https://huggingface.co/Devmurari"><img src="./files/hf.svg" class="iico" title="Hugging Face"></a>
+            <a href="https://medium.com/@harshdevmurari007"><img src="./files/medium.svg" class="iico" title="Medium"></a>
             <a href="https://www.instagram.com/harshdevmurari007/"><img src="./files/insta.svg" class="iico"></a>
             <a href="https://www.youtube.com/@harshdevmurari007"><img src="./files/yt.svg" class="iico"></a>
             <img src="./files/mail.svg" style="cursor: pointer;" class="iico" id="iemail" title="click to reveal">
           </div>
-          <div id="demail" style="opacity: 0;">harshdevmurari007@gmail.com<br>While I receive a lot of emails, I'm always open to discussing research and projects. Feel free to reach out, and I'll do my best to respond promptly.</div> <!-- will reveal email -->
-        </div>  
+          <div id="demail"></div> <!-- will reveal email -->
+        </div>
       </div>
     </div>
 
@@ -37,30 +39,55 @@
 
       <div class="entry row">
         <div class="timespan">
-          2025 -
+          2026 -
         </div>
         <div class="ico">
           <div class="entry-dot"></div>
-          <img src="./files/coming_soon.jpeg">
+          <img src="./files/siera_logo.png">
         </div>
         <div class="desc">
-          coming soon 🧑‍🍳
+          I'm an AI Engineer at Siera Alliance, where I get to see what deep learning actually does once it meets real business data. Most of my time goes into everything in and around the model: checking its outputs against real records, wiring it into existing workflows, and keeping it alive on our on-prem Ampere A40 server (NVIDIA drivers, CUDA, PyTorch, FastAPI, the works). So far:
+
+          <ol>
+            <li><a href="#p-invoice">invoice automation</a>: owned end to end, from sitting with the finance team for requirements to production deployment. ~800 invoices processing a month for a finance team with 98.8% accuracy.</li>
+            <li><a href="#p-tender">tender ai</a>: scrapers and AI summaries across 15-20+ government, development-bank and EU procurement portals, replacing a daily portal-by-portal manual check.</li>
+            <li><a href="#p-dinsight">dinsight</a>: evidence-first retrieval over DIN technical standards. Retrieve, don't generate with grounded answers linking to image references of exact source of truth along 1000+ DINs.</li>
+            <li>Modified the <a href="https://github.com/opendatalab/MinerU">MinerU</a> source code for custom document requirements and pipelines and deployed it on-prem on the ampere A40.</li>
+            <li>Automation scripts that pull tenders from the most popular portals around the world into one place, which Siera's team of experts and engineers then use to decide which tenders to bid on.</li>
+          </ol>
+
+          <div>
+          I also went back to my undergrad college to give a 2.5 hour expert session on <a href="#featured-talks">building real-world AI systems</a> to ~150 students.
+          </div>
         </div>
       </div>
 
       <div class="entry row">
         <div class="timespan">
-          2024 - 2025
+          2025 -
+        </div>
+        <div class="ico">
+          <div class="entry-dot"></div>
+          <img src="./files/saarvak_logo.png">
+        </div>
+        <div class="desc">
+          I co-founded <a href="https://saarvak.in/">Saarvak</a>, a small applied-AI studio built on the idea that an engineering problem is just a perspective. We take messy real-world problems and turn them into working products. I built <a href="#p-docintel">docintel</a> (document intelligence, solo, end to end), <a href="#p-groease">groease</a> (a price-comparison webapp for a client, and our first profitable venture) and <a href="#p-palmistry">palmistry</a> (palm-line segmentation offered as an API to astrology apps). Plus the usual pile of scraping and automation scripts that nobody sees but everything depends on.
+        </div>
+      </div>
+
+      <div class="entry row">
+        <div class="timespan">
+          2024 - 2026
         </div>
         <div class="ico">
           <div class="entry-dot"></div>
           <img src="./files/zeus_logo.png">
         </div>
         <div class="desc">
-          Developed a sketch and stroke-guided latent diffusion model as part of a <a href="https://arxiv.org/abs/2407.05209">research</a> project, leading to a published paper. Took the Deep Learning Specialization by Andrew Ng.
+          Joined Zeus Learning as a Software Engineer, where I explored Document Layout Analysis using multi-modal transformer architectures and worked on mathematical validation algorithms. This is where I got hooked on documents, which turned out to be a recurring theme.
 
           <br><br>
-          Joined Zeus Learning as a Software Engineer, explored Document Layout Analysis using a multi-modal transformer architecture and worked on mathematical validation algorithms.
+          In parallel, I developed a sketch and stroke-guided latent diffusion model as part of a <a href="https://arxiv.org/abs/2407.05209">research</a> project, leading to a published paper, and took the Deep Learning Specialization by Andrew Ng. I also reimplemented <a href="#p-gepa">GEPA</a> from scratch to see if an LLM can get better by reading its own mistakes instead of changing its weights (it can, mostly).
 
           <br><br>
           Along the way, I explored GANs, point cloud processing, 3d reconstruction technologies (pytorch3d, PIFuHD, meshroom), and neural style transfer.
@@ -79,7 +106,7 @@
           I conducted <a href="https://ieeexplore.ieee.org/document/10393218">research</a> in computer vision, working on integrating state-of-the-art algorithms with path planning to develop an autonomous vehicle system. Presented my findings at DJ-ICACTA-23 and published the paper in IEEE Xplore.
 
           <br><br>
-          At VCET-Solecthon, we won the ESVC3000+ and SEVC2023 championships.
+          At VCET-Solecthon, we won the ESVC3000+ and SEVC2023 championships. I also gave my first AI webinar for engineering students at VCET.
         </div>
       </div>
 
@@ -92,13 +119,13 @@
           <img src="./files/solecthon_logo.png">
         </div>
         <div class="desc">
-          I was Perception (Computer Vision) lead at VCET-Solecthon, focused on building robust perception mechanism where objective was to drive a car on road (or any drivable space) without the need of explicit lane markings. Researched and worked on many computer vision tasks including in-house data labelling, improving object detection, dataset curation, lane detection, semantic segmentation, SLAM, etc.
-          
-          <br><br>
-          Won SEVC2022 championship and also secured second rank at OpenCV-Core competition
+          I was the Perception (Computer Vision) lead at VCET-Solecthon, focused on building a robust perception mechanism where the objective was to drive a car on a road (or any drivable space) without the need for explicit lane markings. Researched and worked on many computer vision tasks including in-house data labelling, improving object detection, dataset curation, lane detection, semantic segmentation, SLAM, etc.
 
           <br><br>
-          Simultaneously, I took CS50AI course by Harvard University, worked on many projects on AI domain. Explored DL and CNN via course by Andrew Ng.
+          Won the SEVC2022 championship and also secured second rank at the OpenCV-Core competition.
+
+          <br><br>
+          Simultaneously, I took the CS50AI course by Harvard University and worked on many projects in the AI domain. Explored DL and CNNs via the course by Andrew Ng.
 
           <div class="hassets" style="height:390px; margin: 20px 0 10px 0;">
             <div class="hasset" style="top: 0; left: 0; width: 50%;">
@@ -120,12 +147,12 @@
           <img src="./files/harvard_logo.png">
         </div>
         <div class="desc">
-          Took CS50X by Harvard University, worked on many projects throughout the course and built and deployed <a href="https://youtu.be/PHLny2o9RYE">Dronacharya</a> webapp.
+          Took CS50X by Harvard University, worked on many projects throughout the course and built and deployed the <a href="https://youtu.be/PHLny2o9RYE">Dronacharya</a> webapp.
 
-          <br><br> 
-          Along the way I joined an autonomous-solar-electric vehicle team at college named VCET-Solecthon as autonomus member, at that time objective was to drive a car in constrained environment.
+          <br><br>
+          Along the way I joined VCET-Solecthon, the college's autonomous solar-electric vehicle team, as an autonomous member. At that time the objective was to drive a car in a constrained environment.
           <br>
-          Also worked in aeronautics & aerospace team Airnova as R&D member on drone building and gesture controlled interface for it.
+          Also worked in Airnova, the aeronautics & aerospace team, as an R&D member on drone building and a gesture-controlled interface for it.
         </div>
       </div>
 
@@ -138,9 +165,9 @@
           <img src="./files/vcet_logo.png">
         </div>
         <div class="desc">
-          Admission in BTech at the University of Mumbai, Vidyavardhini's college of engineering and technology with a major in computer science and a honours in artificial intelligence and machine learning.
+          Started my BTech at the University of Mumbai, Vidyavardhini's College of Engineering and Technology, with a major in computer science and honours in artificial intelligence and machine learning.
           <br>
-          Explored the computer science domain and took various courses on web dev. This is where I first got introduced to deep learning by my brother.
+          Explored the computer science domain and took various courses on web dev. This is where I was first introduced to deep learning, by my brother.
         </div>
       </div>
     </div>
@@ -150,22 +177,17 @@
         <div class="ctitle">featured content</div>
         <div class="row">
           <div class="card">
-            <a href="https://drive.google.com/file/d/1K1N9N24cUAN164ecLjlQQ0D7fUiey52p/view?usp=drive_link">
-              <div class="ccimg"><img src="./files/f_opencv.jpg"></div>
-            </a>
-            <div class="cdesc">Secured 2nd prize @ OpenCV-Core challenge, 2022</div>
-          </div>
-          <div class="card">
             <a href="https://ieeexplore.ieee.org/document/10393218">
               <div class="ccimg"><img src="./files/f_researchpaper.png"></div>
             </a>
             <div class="cdesc">Research paper presentation @ DJ-ICACTA 2023</div>
           </div>
           <div class="card">
-            <a href="">
-              <div class="ccimg"><img src="./files/f_sevc22.jpeg"></div>
+            <!-- TODO: replace # with the YouTube link of the seminar -->
+            <a href="#">
+              <div class="ccimg"><img src="./files/f_seminar26.svg"></div>
             </a>
-            <div class="cdesc">1st prize Autonomous round @ SEVC 2022</div>
+            <div class="cdesc">Expert Session: Building Real-World AI Systems @ VCET 2026</div>
           </div>
           <div class="card">
             <a href="https://youtu.be/LxSm77VGHD0?si=A5HmhU-Tkn0emlL3&t=80">
@@ -174,28 +196,34 @@
             <div class="cdesc">1st prize Autonomous round @ SEVC 2023</div>
           </div>
           <div class="card">
+            <a href="">
+              <div class="ccimg"><img src="./files/f_sevc22.jpeg"></div>
+            </a>
+            <div class="cdesc">1st prize Autonomous round @ SEVC 2022</div>
+          </div>
+          <div class="card">
+            <a href="https://drive.google.com/file/d/1K1N9N24cUAN164ecLjlQQ0D7fUiey52p/view?usp=drive_link">
+              <div class="ccimg"><img src="./files/f_opencv.jpg"></div>
+            </a>
+            <div class="cdesc">Secured 2nd prize @ OpenCV-Core challenge, 2022</div>
+          </div>
+          <div class="card">
             <a href="https://youtu.be/UVDfg_f_KgE">
               <div class="ccimg"><img src="./files/f_oscillation24.png"></div>
             </a>
             <div class="cdesc">Winner research paper presentation @ Oscillation 2024</div>
           </div>
           <div class="card">
-            <a href="https://youtu.be/UVDfg_f_KgE">
-              <div class="ccimg"><img src="./files/f_vnps24.png"></div>
-            </a>
-            <div class="cdesc">Winner project showcase @ VNPS 2024</div>
-          </div>
-          <div class="card">
-            <a href="https://youtu.be/PHLny2o9RYE">
-              <div class="ccimg"><img src="./files/f_dronacharya.png"></div>
-            </a>
-            <div class="cdesc">Dronacharya deployed for public use, Dec 2021</div>
-          </div>
-          <div class="card">
             <a href="">
               <div class="ccimg"><img src="./files/coming soon.jpg"></div>
             </a>
             <div class="cdesc">Winner research paper presentation @ Oscillation 2023</div>
+          </div>
+          <div class="card">
+            <a href="https://youtu.be/UVDfg_f_KgE">
+              <div class="ccimg"><img src="./files/f_vnps24.png"></div>
+            </a>
+            <div class="cdesc">Winner project showcase @ VNPS 2024</div>
           </div>
           <div class="card">
             <a href="">
@@ -209,6 +237,12 @@
             </a>
             <div class="cdesc">AI webinar for engineering students @ VCET 2024</div>
           </div>
+          <div class="card">
+            <a href="https://youtu.be/PHLny2o9RYE">
+              <div class="ccimg"><img src="./files/f_dronacharya.png"></div>
+            </a>
+            <div class="cdesc">Dronacharya deployed for public use, Dec 2021</div>
+          </div>
         </div>
       </div>
     </div>
@@ -217,44 +251,86 @@
     <div id="pet-projects" class="container">
       <div class="ctitle">projects</div>
 
+      <div class="project" id="p-invoice">
+        <div class="pico"><img src="./files/p_invoice.png"></div>
+        <div class="pdesc"><b>invoice automation</b> turns the finance team's incoming and outgoing invoices from manual data entry into review-and-confirm. A PDF goes in, MinerU parses it, LLMs extract the fields, and every field comes out pre-filled with a confidence score and the reasoning behind it. The most important design decision was to never trust raw model text: fields like project, office and contractor are resolved against live CRM records with fuzzy matching, and the confidence is calibrated from the match score and the gap to the runner-up. Human corrections are diffed and classified by an LLM, so every mistake becomes a labeled failure case instead of disappearing. Token cost, per-user cost and field confidence are tracked over time and feed a leadership dashboard. Handles ~800 invoices a month for a finance team of ~20, running on our own A40 server.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project" id="p-docintel">
+        <div class="pico"><img src="./files/p_docintel.png"></div>
+        <div class="pdesc"><a href="https://www.docintelai.saarvak.in/">docintel</a> is a document intelligence app I built solo, end to end. Drop in a PDF, Word file, slide deck, scan or image and it gives back summaries, extracted fields, risk flags and cited answers to your questions, with dedicated modes for invoices, contracts, purchase orders and general documents. Under the hood: <a href="https://github.com/opendatalab/MinerU">MinerU</a> for parsing (scans and tables included), a FastAPI backend, Gemini for extraction and reasoning, pgvector for retrieval and an Angular frontend. Live <a href="https://www.docintelai.saarvak.in/">here</a>.</div>
+        <div class="pend"></div>
+      </div>
+
       <div class="project">
         <div class="pico"><img src="./files/p_autopilot.png"></div>
-        <div class="pdesc"><a href="https://github.com/Harsh19012003/Autopilot">autopilot</a> is a research project focused on pure camera based perception mechanisms for autonomous vehicles which dives deep into single-frame, multi-class, state-of-the-art object detection integrating with monocular-cam depth estimation, enabling navigation through dynamic, multi-agent, unstructured environments. <a href="https://ieeexplore.ieee.org/document/10393218">Research paper</a> can be seen here and <a href="https://medium.com/@prajjwalvishwakarma360/autopilot-an-advanced-perception-localization-and-path-planning-techniques-for-autonomous-c82ae4b78abf">friendly blog</a> post here.</div>
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/Autopilot">autopilot</a> is a research project focused on pure camera-based perception for autonomous vehicles. It dives deep into single-frame, multi-class, state-of-the-art object detection integrated with monocular depth estimation, enabling navigation through dynamic, multi-agent, unstructured environments. The research paper is on <a href="https://ieeexplore.ieee.org/document/10393218">IEEE Xplore</a> and <a href="https://arxiv.org/abs/2610.06232">arXiv</a>, and there's a <a href="https://medium.com/@prajjwalvishwakarma360/autopilot-an-advanced-perception-localization-and-path-planning-techniques-for-autonomous-c82ae4b78abf">friendly blog</a> post here.</div>
         <div class="pend"></div>
       </div>
 
       <div class="project">
         <div class="pico"><img src="./files/p_visioblend.png"></div>
-        <div class="pdesc"><a href="https://github.com/Harsh19012003/VisioBlend">visioblend</a> is a research project focused on noval architecure development for denoising latent diffusion probabilistic model which takes inputs human-drawn sketch(with or without colour information) and converts it into realistic depection with a goal of improving current state of LDDPM. Currently its tested on cats generation but can be generalized to any data. <a href="https://doi.org/10.48550/arXiv.2407.05209">Research paper</a> can be seen here and <a href="https://youtu.be/UVDfg_f_KgE">presentation video</a> here.</div>
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/VisioBlend">visioblend</a> is a research project focused on a novel architecture for a denoising latent diffusion probabilistic model that takes a human-drawn sketch (with or without colour information) and turns it into a realistic depiction, with the goal of improving on the current state of LDDPMs. It's currently tested on generating cats, but it can be generalized to any data. The <a href="https://doi.org/10.48550/arXiv.2407.05209">research paper</a> is also on <a href="https://huggingface.co/papers/2407.05209">Hugging Face</a>, and the <a href="https://youtu.be/UVDfg_f_KgE">presentation video</a> is here.</div>
         <div class="pend"></div>
       </div>
 
-      <div class="project">
-        <div class="pico"><img src="./files/p_dronacharya.png"></div>
-        <div class="pdesc"><a href="https://github.com/Harsh19012003/Dronacharya">dronacharya</a> is a collge recommendation system for engineering admission based on entrace examinations jee and mht-cet. It recommends colleges based on marks(both jee and cet), branch/stem and location integrated with official-data released by jee and mht-cet regarding cutoff score for colleges. Deployed and running up at <a href="https://harshdevmuraridronacharya.pythonanywhere.com/">here</a>. Also refer <a href="https://youtu.be/PHLny2o9RYE?si=-qfHLyZlVOsKoU8O">video explaination</a>.</div>
+      <div class="project" id="p-tender">
+        <div class="pico"><img src="./files/p_tender.png"></div>
+        <div class="pdesc"><b>tender ai</b> watches 15-20+ government, development-bank and EU procurement portals so that people don't have to. The scrapers deal with bot detection and login walls (Playwright, curl_cffi), ingestion only processes what changed since the last run so embedding and LLM costs don't grow with every new portal, and every tender PDF is turned into a structured summary (objective, scope, eligibility, deliverables). Search combines exact keyword matching with semantic vector search, so you find both the tender that says "solar" and the one that means it. The whole pipeline runs nightly in about 42 minutes. Next up: more portals (IDB, CAF, World Bank, Latin America) with Spanish and Portuguese keyword support.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project" id="p-dinsight">
+        <div class="pico"><img src="./files/p_dinsight.png"></div>
+        <div class="pdesc"><b>dinsight</b> is evidence-first retrieval over DIN technical standards, the 200-page kind. Misquoting a clause number or a tolerance in standards work is a real liability, so the rule is retrieve, don't generate: the LLM only acts as a router that picks which chunk to fetch, and the answer is the literal excerpt or page region from the source. Every chunk stores its page span, character offsets and bounding box, retrieval is vector search for recall plus a Qwen3 reranker for precision, and fuzzy matching is reserved for DIN numbers and table references. I built a chunk visualizer that overlays chunk boundaries on real PDF pages, which is how we found that paragraphs and diagrams were being dropped. Currently moving from regex-based section chunking to layout- and table-aware chunking (tables stay intact as HTML). Work in progress.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project" id="p-gepa">
+        <div class="pico"><img src="./files/p_gepa.png"></div>
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/GEPA">gepa</a> is my from-scratch implementation of <a href="https://arxiv.org/abs/2507.19457">GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</a>. Instead of learning only from a score, an LLM judge grades each answer on correctness, robustness, completeness and style and writes down why. A reflection step turns that critique into a mutated prompt, two good prompts can be merged into one, and a Pareto frontier keeps the candidates that win on different things instead of a single average winner (visualized with PCA). Built with DSPy on small local models through Ollama. I wrote up what I learned in a <a href="https://medium.com/@harshdevmurari007/gepa-why-teaching-an-llm-to-learn-from-its-mistakes-can-beat-reinforcement-learning-d0f2fdd50c13">blog post</a>.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project" id="p-groease">
+        <div class="pico"><img src="./files/p_groease.jpeg"></div>
+        <div class="pdesc"><a href="https://groease.in">groease</a> compares grocery and retail prices across DMart, BigBasket, Instamart and other popular platforms and points you to the best place to buy. Built end to end for a client, and Saarvak's first profitable venture. The interesting part was the scraping: every retailer has its own page structure, dynamic loading, product naming, price format and anti-bot behaviour, so instead of one generic scraper it's a set of retailer-specific extractors that normalize everything into one comparable format.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project" id="p-palmistry">
+        <div class="pico"><img src="./files/p_hastmudrika.png"></div>
+        <div class="pdesc"><b>palmistry</b> (Palmistry Insights) detects the heart, head and life lines from a phone photo of a palm. It's a ResNet50-based segmentation model that outputs a mask per line, built to hold up across different image quality, lighting and backgrounds, where existing apps struggled to find even the major lines consistently. It's offered as a B2B API that astrology apps can plug in: image in, structured palm lines out. The next version goes from detection to readings based on the line characteristics.</div>
         <div class="pend"></div>
       </div>
 
       <div class="project">
         <div class="pico"><img src="./files/p_gesturex.png"></div>
-        <div class="pdesc"><a href="https://github.com/Harsh19012003/GestureX">gesture-x</a> is a computer vision based interface to interact with your system without need of mouse. Project was initially inspired for making own cnn-architecture and then was integrated with real-time hand gesture classification and recognition, supporting 20 gestures with over 98% accuracy.
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/GestureX">gesture-x</a> is a computer vision based interface for interacting with your system without a mouse. The project was initially an excuse to design my own CNN architecture and then grew into real-time hand gesture classification and recognition, supporting 20 gestures with over 98% accuracy.
         </div>
         <div class="pend"></div>
       </div>
 
       <div class="project">
+        <div class="pico"><img src="./files/p_dronacharya.png"></div>
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/Dronacharya">dronacharya</a> is a college recommendation system for engineering admissions based on the JEE and MHT-CET entrance exams. It recommends colleges based on marks (both JEE and CET), branch and location, using the official cutoff data released by JEE and MHT-CET. Deployed and running <a href="https://harshdevmuraridronacharya.pythonanywhere.com/">here</a>. Also see the <a href="https://youtu.be/PHLny2o9RYE?si=-qfHLyZlVOsKoU8O">video explanation</a>.</div>
+        <div class="pend"></div>
+      </div>
+
+      <div class="project">
         <div class="pico"><img src="./files/p_takshak.png"></div>
-        <div class="pdesc"><a href="https://github.com/Harsh19012003/Project-Takshak">takshak</a> is a farmer assistant project developed with intent to predict and improve agriculture using different ML and DL models. It had features like crop recommendation, yield prediction, disease prediction and weed detection.</div>
+        <div class="pdesc"><a href="https://github.com/Harsh19012003/Project-Takshak">takshak</a> is a farmer assistant project built to predict and improve agriculture using different ML and DL models, with crop recommendation, yield prediction, disease prediction and weed detection.</div>
         <div class="pend"></div>
       </div>
 
       <div class="project">
         <div class="pico"><img src="./files/p_misc.jpg"></div>
-        <div class="pdesc">misc: I built a lot of other random projects over time. 
+        <div class="pdesc">misc: I built a lot of other random projects over time.
           <br><br>
-          Many of those stuff was for courses I took like CS50X, CS50AI, Deep Learning Specialization, freecodecamp, etc. <a href="">Nim playing agent(reinforcement-learning)</a>, <a href="">optimal tic-tac-toe using minimax</a>, <a href="">shopping-churn predictor</a>, <a href="">heridity-trait likelihood given simulation</a>, <a href="">minesweeper-agent knowledge based</a>, <a href="">CNN architecture for traffic sign</a>, <a href="">wikipedia based chatbot</a>, <a href="">IMDB based degree between actors</a>, <a href="">stock-exchange webapp</a>, and many more....
+          Many of them were for courses I took like CS50X, CS50AI, Deep Learning Specialization, freecodecamp, etc. <a href="">Nim playing agent(reinforcement-learning)</a>, <a href="">optimal tic-tac-toe using minimax</a>, <a href="">shopping-churn predictor</a>, <a href="">heridity-trait likelihood given simulation</a>, <a href="">minesweeper-agent knowledge based</a>, <a href="">CNN architecture for traffic sign</a>, <a href="">wikipedia based chatbot</a>, <a href="">IMDB based degree between actors</a>, <a href="">stock-exchange webapp</a>, and many more....
           <br><br>
-          Some projects are developed from scratch or updated some existing work. <a href="https://github.com/Harsh19012003/Colab-Projects/tree/3D-reconstruction-full-body-PIFuHD">3d-photogrammetry(pifuhd)</a>, 3d reconstruction, lane detection, goal-point setting algo in local-map, <a href="https://github.com/Harsh19012003/Free_code_camp">300 hours of web-dev</a>, etc.</div>
+          Some were built from scratch, others extend existing work. <a href="https://github.com/Harsh19012003/Colab-Projects/tree/3D-reconstruction-full-body-PIFuHD">3d-photogrammetry(pifuhd)</a>, 3d reconstruction, lane detection, goal-point setting algo in local-map, <a href="https://github.com/Harsh19012003/Free_code_camp">300 hours of web-dev</a>, etc.</div>
         <div class="pend"></div>
       </div>
     </div>
@@ -264,10 +340,16 @@
       <div class="container">
         <div class="ctitle">featured writing</div>
         <ul class="nodot">
-          <li>Mar 2021 <a href="https://medium.com/@prajjwalvishwakarma360/autopilot-an-advanced-perception-localization-and-path-planning-techniques-for-autonomous-c82ae4b78abf">AUTOPILOT: An Advanced Perception, Localization and Path Planning Techniques</a></li>
+          <li>Oct 2026 <a href="https://medium.com/@harshdevmurari007/gepa-why-teaching-an-llm-to-learn-from-its-mistakes-can-beat-reinforcement-learning-d0f2fdd50c13">GEPA: Why Teaching an LLM to Learn From Its Mistakes Can Beat Reinforcement Learning</a></li>
+        </ul>
+        <ul class="nodot">
+          <li>Jan 2025 <a href="https://medium.com/@harshdevmurari007/word-sense-disambiguation-wsd-bfb4efc14abe">Word Sense Disambiguation (WSD)</a></li>
         </ul>
         <ul class="nodot">
           <li>Sept 2023 <a href="https://techz.vcet.edu.in/2023/09/08/lesks-algorithm-a-knowledge-based-approach-for-word-sense-disambiguation/">Lesk's Algorithm: A Knowledge Based Approach for Word Sense Disambiguation</a></li>
+        </ul>
+        <ul class="nodot">
+          <li>Mar 2021 <a href="https://medium.com/@prajjwalvishwakarma360/autopilot-an-advanced-perception-localization-and-path-planning-techniques-for-autonomous-c82ae4b78abf">AUTOPILOT: An Advanced Perception, Localization and Path Planning Techniques</a></li>
         </ul>
       </div>
     </div>
@@ -278,7 +360,7 @@
 
       <div class="pub">
         <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10393218">AUTOPILOT: An Advanced Perception, Localization and Path Planning Techniques for Autonomous Vehicles using YOLOv7 and MiDaS</a></div>
-        <div class="pub-venue">IEEE 2023</div>
+        <div class="pub-venue">IEEE 2023 (<a href="https://arxiv.org/abs/2610.06232">arXiv</a>)</div>
         <div class="pub-authors">Harshkumar Devmurari, Gautham Kuckian, Prajjwal Vishwakarma</div>
       </div>
 
@@ -290,7 +372,7 @@
 
       <div>
         <br>
-        Also on <a href="https://scholar.google.com/citations?user=HdGPe4YAAAAJ&hl=en&oi=ao">Google Scholar</a>
+        Also on <a href="https://scholar.google.com/citations?user=HdGPe4YAAAAJ&hl=en&oi=ao">Google Scholar</a> and <a href="https://huggingface.co/Devmurari">Hugging Face</a>
       </div>
     </div>
 
@@ -300,8 +382,8 @@
         <li>My <a href="https://medium.com/@harshdevmurari007">primary blog</a></li>
         <li>Check out my <a href="https://youtu.be/U9uE-MKkhLE">coding timelapse</a> for project development! Three months of coding condensed into 7 minutes - it's like watching a sloth do a marathon...</li>
         <li><a href="https://youtu.be/LYEwWNnKRSg?si=Tjd8PwvsyndelVze">YouTube Conversations</a>: Insights with Suraj Mahto on Software Development Interviews</li>
-        <li>0 frameworks were used to make this simple responsive website. This one is pure HTML and CSS in two static files and that's it. Simple design inspired from Andrej Karpathy (Sr. Director of AI at Tesla & co-founder of OpenAI)</li>
-        <li>My <a href="https://huggingface.co/Devmurari">Hugging Face</a> profile with models, datasets, and small experiments.</li>
+        <li>My <a href="https://huggingface.co/Devmurari">Hugging Face</a> profile, with my models, Spaces (demos for gesture-x, document parsing, crop prediction and palmistry) and papers.</li>
+        <li>0 frameworks were used to make this simple responsive website. This one is pure HTML and CSS in two static files and that's it. Simple <b>design inspired from Andrej Karpathy (Sr. Director of AI at Tesla & co-founder of OpenAI)</b></li>
       </ul>
     </div>
 
@@ -313,97 +395,101 @@
     <div class="hdn-content">
       <div class="section" id="education">
           <h2>Education</h2>
-          <p>B.Tech in Computer Science Engineering from Mumbai University, 2020-2024</p>
+          <p>B.Tech in Computer Science Engineering from Mumbai University (Vidyavardhini's College of Engineering and Technology), 2020-2024</p>
           <p>Honours in Artificial Intelligence and Machine Learning from Mumbai University, 2021-2024</p>
-          <p>Deep Learning Specialization, 2022-2024</p>
+          <p>Deep Learning Specialization (Andrew Ng), CS50X and CS50AI (Harvard University)</p>
       </div>
       <div class="section" id="experience">
           <h2>Experience</h2>
-          <p>Full-time Engineer at Zeus Learning, specializing in AI/ML applications, Researching and Working on Document Layout Analysis, Multimodal Neural Networks, State-of-the-Art Transformer Architectures, RAG-based Chatbots, NLP from scratch, 2024 - Present</p>
-          <p>Team Lead in Computer Vision and Autonomous Vehicles research in VCET Solecthon tech team, 2022-2024</p>
-          <p>Member of Research & Development team in Airnova</p>
-          <p>Responsibilities included research, modification, and application of data science and data analytics prototypes. Created and constructed methods and plans for machine learning, employing test findings for statistical analysis and model improvement. Trained and retrained ML systems and models, improved current ML frameworks and libraries, and created machine learning applications in accordance with customer needs.</p>
-          <p>Coordinated with development teams to understand application needs, utilized Python to create scalable code, performed application testing and bug fixing, and integrated storage methods for data. Designed and implemented high-performance, low-latency applications while working closely with front-end programmers.</p>
+          <p>AI Engineer at Siera Alliance, April 2026 - Present. Built invoice automation for the finance team end to end (MinerU parsing, LLM field extraction, fuzzy matching against live CRM records, calibrated confidence scoring, cost and quality dashboards; ~800 invoices/month for ~20 users), Tender AI (scraping and AI summaries across 15-20+ procurement portals, diff-based ingestion, hybrid keyword and vector search, nightly pipeline) and DINsight (evidence-first retrieval over DIN standards with layout-aware chunking and reranking). Modified and deployed MinerU on-prem on an NVIDIA Ampere A40 GPU server (drivers, CUDA, PyTorch, FastAPI).</p>
+          <p>Co-founder at Saarvak, January 2025 - Present. Built DocIntel AI (document intelligence with MinerU, FastAPI, Gemini, pgvector, Angular), Groease (price comparison across DMart, BigBasket, Instamart for a client) and Palmistry Insights (ResNet50 palm-line segmentation offered as a B2B API), plus scraping and automation scripts.</p>
+          <p>Software Engineer at Zeus Learning, June 2024 - March 2026. Document Layout Analysis with multi-modal transformer architectures and mathematical validation algorithms.</p>
+          <p>Perception (Computer Vision) Lead at VCET Solecthon, 2022-2024. Object detection, dataset curation, in-house labelling, lane detection, semantic segmentation, depth estimation, SLAM and visual odometry for autonomous vehicles; won SEVC 2022, SEVC 2023 and ESVC3000+.</p>
+          <p>Research & Development member at Airnova (drone building and gesture-controlled interfaces).</p>
       </div>
       <div class="section" id="projects">
           <h2>Projects</h2>
           <ul>
+              <li><strong>Invoice Automation:</strong> AI pipeline that turns finance invoice data entry into review-and-confirm, with per-field confidence and reasoning, resolved against live CRM data.</li>
+              <li><strong>DocIntel AI:</strong> Document intelligence app for invoices, contracts, purchase orders and general documents: extraction, summaries, risk flags and cited Q&A.</li>
+              <li><strong>Tender AI:</strong> Tender discovery across 15-20+ government, development-bank and EU procurement portals with AI summaries and hybrid search.</li>
+              <li><strong>DINsight:</strong> Evidence-first retrieval over DIN technical standards that returns the literal source excerpt instead of a generated answer.</li>
+              <li><strong>GEPA:</strong> From-scratch implementation of reflective prompt evolution with LLM judges, prompt mutation and merging, and Pareto frontier selection (DSPy, Ollama).</li>
+              <li><strong>Groease:</strong> Grocery and retail price comparison across multiple online retailers, built for a client.</li>
+              <li><strong>Palmistry Insights:</strong> ResNet50-based palm-line segmentation (heart, head and life lines) offered as a B2B API.</li>
               <li><strong>Autopilot:</strong> AI-based perception system for autonomous vehicles, integrating state-of-the-art object detection and depth estimation techniques.</li>
               <li><strong>VisioBlend:</strong> Denoising diffusion model for sketch-based image generation, improving LDDPM with human-drawn sketches and color information.</li>
               <li><strong>Dronacharya:</strong> College recommendation system based on exam scores, using JEE and MHT-CET data to recommend colleges and branches.</li>
               <li><strong>Gesture-X:</strong> Computer vision-based interface for system interaction using hand gestures, supporting 20 gestures with high accuracy.</li>
               <li><strong>Takshak:</strong> Farmer assistant project with features like crop recommendation, yield prediction, disease prediction, and weed detection using ML and DL models.</li>
-              <li><strong>Web Automation Suite:</strong> Automated various web tasks using Python, leveraging libraries such as Selenium and BeautifulSoup for scraping, and automating workflows. Integrated with APIs and databases for seamless data handling.</li>
           </ul>
       </div>
       <div class="section" id="skills">
           <h2>Skills</h2>
           <ul>
-              <li>Data Science</li>
-              <li>Computer Vision</li>
-              <li>Deep Learning</li>
-              <li>Full-Stack Development</li>
-              <li>Research</li>
-              <li>Numpy</li>
-              <li>Matplotlib</li>
-              <li>Scikit Learn</li>
-              <li>Caffe</li>
-              <li>Caffe2</li>
-              <li>Darknet</li>
-              <li>Pytorch</li>
-              <li>Tensorflow</li>
-              <li>AWS</li>
-              <li>Machine Learning</li>
               <li>Python</li>
-              <li>Multimodal Neural Networks</li>
+              <li>PyTorch</li>
+              <li>TensorFlow</li>
+              <li>CUDA/cuDNN</li>
+              <li>NVIDIA GPU servers (Ampere A40)</li>
+              <li>Deep Learning</li>
+              <li>Computer Vision</li>
               <li>Object Detection</li>
               <li>Segmentation</li>
-              <li>CUDA/CuDNN</li>
-              <li>Data Pipelines</li>
-              <li>Artificial Intelligence</li>
+              <li>Diffusion Models</li>
+              <li>Multimodal Neural Networks</li>
               <li>Document Layout Analysis</li>
+              <li>Document Intelligence</li>
+              <li>MinerU</li>
+              <li>OCR</li>
+              <li>Large Language Models (LLMs)</li>
+              <li>Gemini API</li>
+              <li>Prompt Optimization</li>
+              <li>DSPy</li>
+              <li>Ollama</li>
+              <li>Retrieval-Augmented Generation (RAG)</li>
+              <li>Rerankers</li>
+              <li>Agentic AI Systems</li>
               <li>Natural Language Processing (NLP)</li>
-              <li>Chatbots</li>
-              <li>Neural Networks</li>
-              <li>Autonomous Systems</li>
-              <li>Data Pipeline Development</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+              <li>pgvector</li>
+              <li>MinIO</li>
+              <li>HashiCorp Vault</li>
+              <li>Async Processing</li>
+              <li>Web Scraping</li>
+              <li>Playwright</li>
+              <li>Selenium</li>
+              <li>BeautifulSoup</li>
+              <li>Data Pipelines</li>
+              <li>Angular</li>
+              <li>JavaScript</li>
               <li>C</li>
               <li>C++</li>
-              <li>JavaScript</li>
-              <li>Matlab</li>
-              <li>Simulink</li>
-              <li>CNN</li>
-              <li>RNN</li>
-              <li>FPN</li>
-              <li>Feature Extraction</li>
-              <li>Architecture Design</li>
-              <li>Mathematics and Statistics</li>
-              <li>Exploratory Data Analysis (EDA)</li>
-              <li>Data Collection</li>
-              <li>Data Preprocessing</li>
               <li>SLAM</li>
               <li>Visual Odometry</li>
               <li>OpenVINO</li>
               <li>Optimization of ML/DNN Models</li>
-              <li>Neural Processing Engines (SNPE, TIDL)</li>
+              <li>NumPy</li>
               <li>Pandas</li>
-              <li>Pickle</li>
-              <li>ElementTree Parsing (XML)</li>
-              <li>Jinja Template</li>
+              <li>Scikit-learn</li>
+              <li>Matplotlib</li>
               <li>Git</li>
+              <li>Research</li>
           </ul>
       </div>
       <div class="section" id="additional-info">
           <h2>Additional Information</h2>
           <ul>
-              <li><strong>IEEE 2023:</strong> <a href="#">AUTOPILOT: An Advanced Perception, Localization, and Path Planning Techniques for Autonomous Vehicles using YOLOv7 and MiDaS</a> by Harshkumar Devmurari, Gautham Kuckian, Prajjwal Vishwakarma</li>
-              <li><strong>arXiv 2024:</strong> <a href="#">VisioBlend: Sketch and Stroke-Guided Denoising Diffusion Probabilistic Model for Realistic Image Generation</a> by Harshkumar Devmurari, Gautham Kuckian, Prajjwal Vishwakarma</li>
-              <li><strong>Web Automation Suite:</strong> Automated various web tasks, integrated with APIs and databases, demonstrating proficiency in backend automation and frontend integration.</li>
+              <li><strong>IEEE 2023:</strong> <a href="https://ieeexplore.ieee.org/document/10393218">AUTOPILOT: An Advanced Perception, Localization, and Path Planning Techniques for Autonomous Vehicles using YOLOv7 and MiDaS</a> by Harshkumar Devmurari, Gautham Kuckian, Prajjwal Vishwakarma</li>
+              <li><strong>arXiv 2024:</strong> <a href="https://doi.org/10.48550/arXiv.2407.05209">VisioBlend: Sketch and Stroke-Guided Denoising Diffusion Probabilistic Model for Realistic Image Generation</a> by Harshkumar Devmurari, Gautham Kuckian, Prajjwal Vishwakarma</li>
+              <li><strong>Talks:</strong> Expert session "Building Real-World AI Systems" at VCET (Oct 2026, ~150 students); AI webinar for engineering students at VCET (2024).</li>
+              <li><strong>Writing:</strong> GEPA: Why Teaching an LLM to Learn From Its Mistakes Can Beat Reinforcement Learning (Medium, 2026); Word Sense Disambiguation (Medium, 2025); Lesk's Algorithm (VCET TechZ, 2023).</li>
           </ul>
       </div>
     </div>
-      
-  
+
+
 
 
 
@@ -427,11 +513,10 @@
         e_is_shown = !e_is_shown;
       })
 
-      console.log("Logged from script");
-
-      (function(){
+      // visitor notification, disabled: uncomment the emailjs script in <head> and the onload line below to enable
+      if (window.emailjs) {
         emailjs.init("bQAZAVEzf6EBhiOec");
-      })();
+      }
 
       function sendEmailNotification() {
 
@@ -463,7 +548,7 @@
             Browser: ${user_browser},
             Screen: ${user_screen},
             OS: ${user_os},
-            Platform: ${user_platform}, 
+            Platform: ${user_platform},
             Version: ${user_version}`
           });
         })
@@ -472,27 +557,8 @@
       }
 
       // Trigger the email when the page loads
-      window.onload = sendEmailNotification;
+      // window.onload = sendEmailNotification;
     </script>
-      
-</body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
-      div.grammarly-desktop-integration {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-        -moz-user-select: none;
-        -webkit-user-select: none;
-        -ms-user-select:none;
-        user-select:none;
-      }
 
-      div.grammarly-desktop-integration:before {
-        content: attr(data-content);
-      }
-    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
+</body>
+</html>
